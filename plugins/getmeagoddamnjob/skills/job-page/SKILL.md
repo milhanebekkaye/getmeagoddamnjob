@@ -7,7 +7,7 @@ description: Changes, explains or repairs the user's Get Me a Goddamn Job Notion
 
 Read `references/rules.md`, then `references/notion-template.md` for how the page is built.
 
-1. Say in one sentence what you understood. Small and reversible (add or hide a column, a card, an order, a colour, a text): do it, then show the link. Anything that removes information: hide it rather than delete it; if deleting is really wanted, say what will be lost and wait for a yes.
+1. If the request is vague, offer likely changes on a card. Otherwise say in one sentence what you understood. Small and reversible (add or hide a column, a card, an order, a colour, a text): do it, then show the link. Anything that removes information: hide it rather than delete it; if deleting is really wanted, say what will be lost and wait for a yes.
 2. Fetch the page just before editing and make the smallest edit. Rewriting the whole page can shuffle the blocks: if you must, copy the existing links to sub-pages and databases exactly, then fetch again and check the order.
 3. Update "For the AI" in Advanced with any renamed or added column, so the next runs follow.
 4. Change of criteria: update Profile, not only the page. Change of rhythm: update Settings and the scheduled task if there is one.

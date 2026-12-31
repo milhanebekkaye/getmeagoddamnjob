@@ -5,15 +5,15 @@ One scheduled task does everything, through the job-daily-run skill. Create it a
 ## Before creating
 1. Setup must be finished: Profile, My CV and Settings filled. Otherwise finish it first.
 2. Look at the tasks that already exist. One is there for this search: change it, never create a double.
-3. Ask, with the default first:
+3. Ask with one card to tap (never as text when a question tool is available), default first:
    - days: Monday to Friday;
-   - exact time: 8:00, in their own time zone (ask the city if unknown);
+   - exact time: 7:00, 8:00 (recommended), 12:00 or 18:00, or any time they type, in their own time zone (ask the city if unknown);
    - only if they chose "The AI, when I say Yes": a second short run in the late afternoon, for example 18:00, which reads answers and sends, without searching. Otherwise their Yes waits for the next morning. Default: yes.
 
 Use the exact time they gave. Say that the run may start a few minutes late and lasts a while, so the page is ready somewhat after that time.
 
 ## Create
-Use the scheduling tool of this session; load it first if it has to be loaded. Show the user the name, days, time and what it will do, get their yes, then create. Each run starts in a new conversation that knows nothing: the instruction must be complete. Translate it and fill in every bracket.
+Use the scheduling tool of this session; load it first if it has to be loaded. Show the user the name, days, time and what it will do, get their yes with a card, then create. Each run starts in a new conversation that knows nothing: the instruction must be complete. Translate it and fill in every bracket.
 
 Name: "Get Me a Goddamn Job, morning run"
 > Do the daily run of "Get Me a Goddamn Job" using the job-daily-run skill. Everything about me is in my Notion page "Get Me a Goddamn Job": [link]. Read Profile, My CV, Settings and Advanced first. Follow the sending choice ticked in Settings. If the skill, Notion or my mailbox is unavailable, do not improvise: do what is safely possible and tell me what is missing.

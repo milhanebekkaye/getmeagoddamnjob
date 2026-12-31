@@ -9,7 +9,7 @@ Read `references/rules.md`. Read open actions, applications and Settings.
 
 Start with one line: number of answers expected and total minutes. Then at most five actions, in this order: reply to a person, interview, answer a question, application with a deadline, email ready, LinkedIn, follow-up. For each: what, why now, time, link.
 
-Then offer to do them together, one by one: show the text, take the answer in the chat ("yes", "change this", "no", "done"), and apply it through job-send, job-cv or job-follow-up. Write the answer in the page so both stay the same.
+Then offer to do them together, one by one: show the text, open a card (Yes / To change / No / Done; for "To change", offer likely changes such as shorter, other tone, other experience), and apply it through job-send, job-cv or job-follow-up. Write the answer in the page so both stay the same.
 
 Nothing to do: say so, and offer a search or a rest. Do not invent chores.
 

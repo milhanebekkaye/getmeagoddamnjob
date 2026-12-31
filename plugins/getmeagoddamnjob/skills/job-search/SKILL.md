@@ -42,4 +42,5 @@ Create the application (stage "Ready"), the contact, and one next action:
 When something is missing, create a question instead, precise enough to answer in one sentence.
 
 ## 8. Tell the user
+If the user is there, end with a card: which openings to keep (several), and for the ones refused, why (too far, wrong role, company, conditions). Save the reasons.
 Three to six lines: what you found, what you dropped and why, what they need to do, how long it takes. Zero result is a normal answer: say it and suggest one criterion to loosen.

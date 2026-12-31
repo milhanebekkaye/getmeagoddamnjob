@@ -18,7 +18,7 @@ For each application sent and not closed, search the mailbox for messages receiv
 - **"Don't write again"**: contact set to "Do not write", nothing more is prepared for them.
 A reply you cannot classify becomes a question to the user, with the message quoted in one line.
 
-If the user reports a reply received elsewhere (phone, LinkedIn), update the same way.
+If the user reports a reply received elsewhere (phone, LinkedIn), ask with a card which company and what kind of reply (interview, question, refusal, offer), then update the same way.
 
 ## Then follow-ups
 Only if the box is ticked in Settings. After the delay set there (7 days by default), with no reply of any kind: one follow-up, once. Two or three sentences in the same thread, one new useful element if there is one, no reproach. Draft it with job-send and create the action. After a second silence of the same length, propose closing.

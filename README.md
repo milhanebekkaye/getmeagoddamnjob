@@ -7,7 +7,7 @@ Ce plugin aide à trouver un emploi, un stage ou une alternance. Claude apprend 
 **Commencer**
 1. Dans Claude, ouvre la page Plugins (https://claude.ai/customize/plugins), choisis Add puis Add marketplace, colle `milhanebekkaye/getmeagoddamnjob` et installe « Get Me a Goddamn Job ».
 2. Ouvre une nouvelle conversation, joins ton CV et écris : « Aide-moi à trouver un job ».
-3. Claude te guide : connexion de Notion et Gmail, questions sur ton parcours, création de ta page. Compte 20 à 30 minutes. Tu peux t'arrêter et reprendre.
+3. Claude te guide : connexion de Notion et Gmail, questions sur ton parcours, création de ta page. Presque tout se fait en cliquant sur des réponses. Compte 15 à 25 minutes. Tu peux t'arrêter et reprendre.
 
 **Ensuite**, tu peux dire : « cherche des offres », « adapte mon CV à cette offre », « qu'est-ce que je dois faire aujourd'hui ? », « j'ai eu une réponse », « change ma page ».
 
@@ -28,7 +28,7 @@ This plugin helps you find a job, an internship or an apprenticeship. Claude lea
 **Start**
 1. In Claude, open the Plugins page (https://claude.ai/customize/plugins), choose Add, then Add marketplace, paste `milhanebekkaye/getmeagoddamnjob` and install "Get Me a Goddamn Job".
 2. Open a new chat, attach your CV and write: "Help me find a job".
-3. Claude guides you: connecting Notion and Gmail, questions about your background, building your page. Allow 20 to 30 minutes. You can stop and come back.
+3. Claude guides you: connecting Notion and Gmail, questions about your background, building your page. Almost everything is done by tapping answers. Allow 15 to 25 minutes. You can stop and come back.
 
 **Then** say things like: "find openings", "adapt my CV to this job", "what should I do today?", "I got a reply", "change my page".
 
