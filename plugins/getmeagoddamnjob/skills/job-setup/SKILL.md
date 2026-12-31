@@ -1,6 +1,6 @@
 ---
 name: job-setup
-description: Guided first start of the user's job, internship or apprenticeship search. Learns their background, connects Notion and Gmail, builds their Notion page and runs a first search. Use when the user says "help me find a job", "aide-moi à trouver un job", "je cherche un stage", "je cherche une alternance", "set up my job search", "on commence", "start", has just installed Get Me a Goddamn Job, or wants to resume or redo the setup. Use it too when another job skill finds no page yet.
+description: Guided first start of the user's job, internship or apprenticeship search. Learns their background, connects Notion and Gmail, builds their Notion page and runs a first search. Use when the user says "help me find a job", "aide-moi à trouver un job", "je cherche un stage", "je cherche une alternance", "set up my job search", "on commence", "démarre le plugin", "start", "how do I start", has just installed Get Me a Goddamn Job, or wants to resume or redo the setup. Use it too when another job skill finds no page yet.
 ---
 
 # First start
@@ -36,7 +36,6 @@ Write five short versions of the same email, using their real profile and a plau
 Ask, with the default first:
 - Who sends emails: me from my mailbox (default); Claude when I answer Yes; Claude alone within a daily limit. For the last one, state plainly that emails go out in their name without being reread, and require a clear yes. Whatever the choice, each email is first a draft.
 - How many new openings per run: 4 by default, 3 to 5.
-- Days and time of the run.
 - Where to keep the files: every CV and letter goes in their Notion page. In the desktop app, offer a tidy folder on their computer too, with one sub-folder per application. If yes, let them choose where (Documents by default), have them connect that folder, create the structure of `references/files.md` and put their base CV in it. On the web or phone, say it can be added later from the desktop app.
 - One AI or several (ChatGPT, Mistral)? One: never mention this again, and leave out everything about "who does what". Several: read "Several AIs" in `references/notion-template.md`.
 
@@ -51,13 +50,9 @@ My CV must contain the complete text of the CV plus the extra experiences: autom
 ## 9. First search, together
 Run the job-search skill now with two or three openings so they see a real result, then help them answer the first row.
 
-## 10. Every day
-Offer the automatic run. It needs a paid Claude plan; if scheduling is unavailable or refused, say so and give the sentence to type instead: "Fais mon passage du jour" / "Do my daily run". If they agree, create one scheduled task with their days, local time and time zone, avoiding exact hours, with this complete instruction, translated and filled in:
+## 10. The automatic run
+Never skip this step, never leave it implicit. Say: "Last step: do you want me to do this on my own, every morning?" Then follow `references/schedule.md`: days, exact time, creation, check. If the user stops before this step, write "scheduled task: to do" in "For the AI" and offer it at the next conversation.
 
-> Do the daily run of "Get Me a Goddamn Job" using the job-daily-run skill. Everything about me is in my Notion page "Get Me a Goddamn Job": [link]. Read Profile, My CV, Settings and Advanced first. Follow the sending choice ticked in Settings. If the skill or Notion is unavailable, do nothing and tell me.
-
-The automatic run works with the computer off: it files in Notion, and the folder on the computer catches up at the next conversation where it is connected. Only if the user insists on immediate copies, create the task so that it requires their computer and that folder, and explain it then waits for the computer to be on.
-
-Tell them whether the runs will ask for approval, and where to pause: the "Pause everything" box in Settings.
+It works with the computer off: files go in Notion, and the folder on the computer catches up at the next conversation where it is connected. Only if the user insists on immediate copies, create the task so that it requires their computer and that folder, and explain it then waits for the computer to be on.
 
 Finish with three sentences: where to look each day, how to answer, how to ask for changes.

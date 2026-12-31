@@ -11,6 +11,8 @@ Ce plugin aide à trouver un emploi, un stage ou une alternance. Claude apprend 
 
 **Ensuite**, tu peux dire : « cherche des offres », « adapte mon CV à cette offre », « qu'est-ce que je dois faire aujourd'hui ? », « j'ai eu une réponse », « change ma page ».
 
+**Le passage automatique** se crée à la fin du démarrage : tu choisis les jours et l'heure. Plus tard, dis « crée mes tâches planifiées » ou « change l'heure ».
+
 **Il te faut** un compte Claude, un compte Notion gratuit et un compte Gmail. Le passage automatique chaque jour demande un abonnement Claude payant. Sans abonnement, tu lances la recherche toi-même en une phrase.
 
 **Où sont tes CV et lettres ?** Dans ta page Notion, à chaque candidature. Avec l'application Claude sur ordinateur, tu peux aussi avoir un dossier rangé, avec un sous-dossier par candidature.
@@ -29,6 +31,8 @@ This plugin helps you find a job, an internship or an apprenticeship. Claude lea
 3. Claude guides you: connecting Notion and Gmail, questions about your background, building your page. Allow 20 to 30 minutes. You can stop and come back.
 
 **Then** say things like: "find openings", "adapt my CV to this job", "what should I do today?", "I got a reply", "change my page".
+
+**The automatic run** is created at the end of the setup: you choose the days and the time. Later, say "schedule my daily run" or "change the time".
 
 **You need** a Claude account, a free Notion account and a Gmail account. The automatic daily run needs a paid Claude plan. Without one, you start each search yourself with one sentence.
 
