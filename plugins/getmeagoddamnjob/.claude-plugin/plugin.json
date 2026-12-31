@@ -1,0 +1,20 @@
+{
+  "name": "getmeagoddamnjob",
+  "displayName": "Get Me a Goddamn Job",
+  "version": "0.2.0",
+  "description": "Your job, internship or apprenticeship search, run by Claude: it learns your story, finds live openings, adapts your CV, drafts your emails in Gmail and keeps a simple Notion page up to date. You approve what goes out.",
+  "author": {
+    "name": "Milhane Bekkaye"
+  },
+  "license": "MIT",
+  "keywords": [
+    "job search",
+    "internship",
+    "resume",
+    "cover letter",
+    "notion",
+    "gmail"
+  ],
+  "homepage": "https://github.com/milhanebekkaye/getmeagoddamnjob",
+  "repository": "https://github.com/milhanebekkaye/getmeagoddamnjob"
+}

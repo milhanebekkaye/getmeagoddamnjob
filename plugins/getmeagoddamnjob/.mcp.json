@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "notion": { "type": "http", "url": "https://mcp.notion.com/mcp" },
+    "gmail": { "type": "http", "url": "https://gmailmcp.googleapis.com/mcp/v1" }
+  }
+}

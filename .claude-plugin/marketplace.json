@@ -1,0 +1,12 @@
+{
+  "name": "getmeagoddamnjob-marketplace",
+  "description": "Get Me a Goddamn Job: a job, internship and apprenticeship search run by Claude",
+  "owner": { "name": "Milhane Bekkaye" },
+  "plugins": [
+    {
+      "name": "getmeagoddamnjob",
+      "source": "./plugins/getmeagoddamnjob",
+      "description": "Finds live openings, adapts your CV, drafts your emails in Gmail and keeps a simple Notion page up to date. You approve what goes out."
+    }
+  ]
+}
