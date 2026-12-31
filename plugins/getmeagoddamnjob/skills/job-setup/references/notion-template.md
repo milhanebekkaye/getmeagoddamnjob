@@ -7,7 +7,7 @@ Before writing page content, read Notion's own formatting guide if the connectio
 
 ## Order of work
 1. Home page (icon 🎯, full width, cover `https://app.notion.com/images/page-cover/gradients_8.png`) and the five sub-pages.
-2. The five databases, created inside Avancé, in this order: Passages, Entreprises, Candidatures, Contacts, Prochaines actions. Replace `<...>` with the data source just created.
+2. The six databases, created inside Avancé, in this order: Passages, Entreprises, Candidatures, Contacts, Prochaines actions, Mes choix (see Réglages). Replace `<...>` with the data source just created.
 3. Linked views on the home page, one at a time, hiding the source title.
 4. Fetch the home page, then arrange with one full write that copies the exact database and page tags found. Fetch again: blocks can be shuffled. Fix with small edits.
 5. Look at the page if a browser is available, otherwise ask the user what they see.
@@ -52,40 +52,38 @@ Short sections: Qui je suis; Mon histoire (each experience: what, result, liked 
 Full text of the CV, then "Expériences en plus". This is what automatic runs use.
 
 ## Réglages
-Columns of coloured cards with one box each. The box sits under the text with an invisible character as its label (a zero-width space, U+200B): Notion removes a box with no label, and strikes the label through once ticked.
+Full width, same cover as the home page. Choices live in a sixth database, "Mes choix", created inside Avancé; the page shows it as eight small tables, one per list, in columns. People tick a real box, type a new city or company on the empty last line, and nothing is struck through. Never use to-do boxes inside coloured cards for settings: they get lost when the page is created.
 
-```
-<callout icon="⚙️" color="blue_bg">
-Coche ou décoche, ou dis-le à l'IA. Le prochain passage en tient compte. Quel que soit ton choix, chaque mail est d'abord un brouillon dans ta boîte.
-</callout>
-## ✉️ Qui envoie les mails ?
-Un seul choix.
-<columns>
-<column>
-<callout icon="✍️" color="green_bg">
-<b>Moi, depuis ma boîte mail</b>
+**Mes choix**
+`"Choix" TITLE, "Actif" CHECKBOX, "Liste" SELECT('Envoi des mails':green, 'Travail de l''IA':blue, 'Jours':gray, 'Villes et pays':purple, 'Métiers':yellow, 'Contrat':orange, 'Entreprises à viser':pink, 'À éviter':red), "Précision" RICH_TEXT, "Ordre" NUMBER`
 
-Je relis le brouillon et je clique sur Envoyer.
+Rows to create ("Actif" follows the user's answers):
+- Villes et pays: what they chose, ticked, plus three or four plausible ones unticked.
+- Métiers: same, with two or three neighbouring roles unticked.
+- Contrat: Job, Stage, Alternance, Sur place, Hybride, Télétravail complet.
+- Entreprises à viser: those they named. Empty is fine.
+- À éviter: each refusal that is a company, a type of company or a sector; the detail goes in "Précision".
+- Envoi des mails: Moi, depuis ma boîte mail / L'IA, quand je dis Oui / L'IA, toute seule. One ticked.
+- Travail de l'IA: Chercher des offres, Adapter mon CV, Écrire mes lettres, Repérer les réponses, Préparer les relances, Tout mettre en pause (unticked).
+- Jours: Lundi to Dimanche; ticked only once the automatic run exists.
 
-- [x] [U+200B]
-</callout>
-</column>
-<column> 👍 yellow_bg: "L'IA, quand je dis Oui" / "Elle envoie le brouillon au prochain passage." / box </column>
-<column> ⚡ red_bg: "L'IA, toute seule" / "Elle envoie sans me demander, dans ma limite." / box </column>
-</columns>
-## 🤖 Ce que l'IA fait pour moi
-```
-Three columns of two gray cards, same shape: 🔎 Chercher des offres, 🔁 Préparer les relances | 📄 Adapter mon CV, 🔔 Repérer les réponses | ✏️ Écrire mes lettres, 🛑 Tout mettre en pause (red, unticked).
-When reading, each box belongs to the card it is in.
+One linked table view per list, on the Réglages page, source title hidden:
+`FILTER "Liste" = "Villes et pays"; SORT BY "Ordre" ASC; SHOW "Actif", "Choix"; WIDTH "Actif" 60, "Choix" 240`
 
-Then "📏 Mes limites", a two-column table: Jours de recherche; Nouvelles entreprises par passage (4); Mails envoyés par l'IA, maximum par jour (5); Relance sans réponse (après 7 jours, une seule fois); Langue des messages (celle de l'entreprise).
-End with a purple callout 🎨: "**Cette page ne te convient pas ?** Demande à l'IA : « enlève les contacts », « ajoute le salaire ». Elle change la page pour toi."
+Layout. Above each table, a small coloured callout with its question:
+1. Blue callout 👇: "**Coche ce que tu veux, décoche le reste.** Pour ajouter une ville ou une entreprise, clique sur la ligne vide en bas de la liste, écris son nom, puis coche. L'IA en tient compte à son prochain passage."
+2. "🤖 L'IA", three columns: ✉️ Qui envoie les mails ? Un seul choix | ⚙️ Que fait l'IA pour moi ? | 📅 Quels jours ?
+3. "🔎 Ce que je cherche", three columns: 📍 Où ? | 💼 Quels métiers ? | 📄 Quel contrat ?
+4. "🏢 Les entreprises", two columns: 🎯 À viser (L'IA regarde celles-ci en premier) | 🚫 À éviter
+5. "📏 Mes limites", a two-column table: Heure du passage automatique; Nouvelles entreprises par passage; Salaire minimum; Mails envoyés par l'IA, maximum par jour (5); Relance sans réponse (après 7 jours, une seule fois); Langue des messages (celle de l'entreprise).
+
+Then check: fetch the page, confirm eight tables under the right question, sections in this order, and ticked rows matching the answers. Sections shuffled: move the headings and callouts with small edits, not the tables.
 
 ## Mode d'emploi
 Half a page: every day (open the page, answer the rows), what each answer does, how to talk to the AI (five example sentences), how to pause.
 
 ## Avancé
-One line: "Tu n'as pas besoin d'ouvrir cette page." Then the five databases, then a closed toggle "Pour l'IA / For the AI" with: links to each database, language, time zone, names of columns and answers in use, scheduled task yes or no, folder on the computer (its path, or none), AIs in use.
+One line: "Tu n'as pas besoin d'ouvrir cette page." Then the six databases, then a closed toggle "Pour l'IA / For the AI" with: links to each database, language, time zone, names of columns and answers in use, scheduled task yes or no, folder on the computer (its path, or none), AIs in use.
 
 ## Several AIs
 Only if the user has several. Add their names to the "IA", "Trouvée par" and "Préparée par" choices. In Réglages add a "Qui fait quoi" table: AI, zone (places or types of company, no overlap), time (at least 45 minutes apart), sends emails yes or no (one only). Another assistant cannot use this plugin: write for it a complete instruction to paste, with the link to the page, its zone, the shared rules, the four checks before preparing, and "never send". Notion must also be connected there.
@@ -105,6 +103,8 @@ Only if the user has several. Add their names to the "IA", "Trouvée par" and "P
 | Temps, Quand, Statut, Ordre, Lien, Préparée par | Time, When, State, Order, Link, Prepared by |
 | Ouverte, Terminée, Annulée | Open, Closed, Cancelled |
 | À toi de jouer, L'IA s'en occupe, Terminé, À venir | Your turn, The AI is on it, Finished, Coming up |
+| Mes choix, Choix, Actif, Liste, Précision | My choices, Choice, On, List, Detail |
+| Villes et pays, Métiers, Contrat, Entreprises à viser, À éviter, Envoi des mails, Travail de l'IA, Jours | Cities and countries, Roles, Contract, Companies to target, To avoid, Sending emails, What the AI does, Days |
 | Je cherche, L'IA est active, Où j'en suis, Dernier passage | Looking for, The AI is on, Where I'm at, Last run |
 | Moi, depuis ma boîte mail / L'IA, quand je dis Oui / L'IA, toute seule | Me, from my mailbox / The AI, when I say Yes / The AI alone |
 | Chercher des offres, Adapter mon CV, Écrire mes lettres, Préparer les relances, Repérer les réponses, Tout mettre en pause | Find openings, Adapt my CV, Write my letters, Prepare follow-ups, Spot replies, Pause everything |

@@ -23,7 +23,7 @@ Name: "Get Me a Goddamn Job, evening run"
 
 ## After creating
 - Read the task back and check days, time and time zone. Never say it exists without that check.
-- Write days, times and "scheduled task: yes" in Settings and in "For the AI".
+- Tick the days in "My choices", write the time in the limits of Settings, and "scheduled task: yes" in "For the AI".
 - Explain whether runs go ahead alone or wait for approval, as the tool reports it, and where to change it. If they wait for approval, say so clearly: nothing will happen until the user approves.
 - Offer to do one run now, to see the result.
 - To pause: the "Pause everything" box in Settings. To stop: "stop the automatic run".

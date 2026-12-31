@@ -46,6 +46,8 @@ This part is written or dictated, not ticked. For each item ticked above, one op
 3. What matters most? (several, two at most) Learning a lot / A good team / Pay / Hours and balance
 4. What do you refuse? (several) [four plausible for these roles: weekend work, cold calling, long commute, a sector, travelling]
 
+Then, in the same card if there is room, otherwise in the chat: Any companies you dream of, or want to avoid? A text box; "none" is fine.
+
 ## Card 5. Practical points
 Only the useful ones.
 1. Can you work in [country]? Yes, nothing to do / I need a permit or visa / I don't know. Only if it is not obvious. Ask how they want it worded in applications; keep nothing else on the subject.

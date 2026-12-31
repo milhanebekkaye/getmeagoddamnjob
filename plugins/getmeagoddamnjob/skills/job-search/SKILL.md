@@ -5,7 +5,7 @@ description: Finds live openings matching the user's profile, checks each one on
 
 # Find openings
 
-Read `references/rules.md`, then Profile, My CV and Settings. If "Pause everything" is ticked, stop and say so, unless the user is asking you directly now.
+Read `references/rules.md`, then Settings (the ticked choices), Profile and My CV. Before searching, state the search in one line for yourself: contract, roles, places, companies to avoid. Every opening kept must match it. If "Pause everything" is ticked, stop and say so, unless the user is asking you directly now.
 
 ## 1. What is already known
 Read Companies and Applications entirely, including refused ones. Read recent refusals ("No") and the comments left by the user ("Your note"): they are the best guide to what to avoid. State the pattern you applied in the final summary.
@@ -15,9 +15,11 @@ Target the number set in Settings (3 to 5). This is a ceiling, never a quota: tw
 
 If the user gave a link or company, do only that one.
 
+Companies to target come first: check their careers page at each run, at most three per run, in turn. No opening there: say so, and suggest a direct message only if it makes sense.
+
 ## 3. Four checks, before writing anything
 1. **The opening is live.** Open the original page, on the company's site or its application tool. Search results and aggregators are often out of date. "No longer accepting", an error, or a page listing other jobs means closed: drop it. If the page cannot be opened, do not call it live: mark it "to check".
-2. **It fits.** Contract, place, dates, level, right to work, refusals. One blocking mismatch: drop it.
+2. **It fits.** Contract, place, dates, level, right to work, refusals, minimum pay when the posting shows it. One blocking mismatch: drop it. A near miss is not kept "to ask": at most, mention it in one line of the summary.
 3. **Not already contacted.** Look for the company in Notion AND in the mailbox, sent and received, by name and by email domain. A past refusal, application or conversation: do not prepare it as new. Ask the user, giving the date.
 4. **It is real.** A company with a site and identifiable people. Requests for money or ID, or a personal mailbox used by a "recruiter": drop it and warn.
 

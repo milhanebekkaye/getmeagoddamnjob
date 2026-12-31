@@ -11,9 +11,17 @@ When the user is there, ask with the session's question tool (such as AskUserQue
 ## Where things live
 Every session starts from zero. The user's Notion is the memory.
 1. Search Notion for the page "Get Me a Goddamn Job". Several matches: take the one whose "Advanced" page holds the block "For the AI". Still unsure: ask.
-2. Fetch it, then its sub-pages: Profile, My CV, Settings, Advanced. The block "For the AI" in Advanced lists links to the five databases, the language, the time zone, the names of columns and answers in use.
+2. Fetch it, then its sub-pages: Profile, My CV, Settings, Advanced. The block "For the AI" in Advanced lists links to the six databases, the language, the time zone, the names of columns and answers in use.
 3. Fetch each database before writing in it. Use the column names found there, not the ones you expect. If the user renamed something, follow the new name and update "For the AI". If a needed column is gone, ask whether to recreate it (unattended: skip that write and report it).
 4. No page found: run the setup skill (job-setup). Unattended: stop and say so.
+
+## Settings decide
+Read the ticked rows of "My choices" at the start of every task. They win over Profile, My CV, older conversations and anything Claude remembers about the user.
+- Places, roles, contract: only the ticked rows, exactly. "Paris" and "Job" ticked means no internship and no other country, even if the CV or memory suggests it. Nothing ticked in a list: ask; unattended, use Profile and say so.
+- To avoid: a ticked row is never proposed or contacted.
+- Sending emails: the ticked mode. None or several ticked: treat as "Me, from my mailbox" and ask.
+- A row the user added without ticking is not active: point it out once, do not act on it.
+- When the user states a new wish in the chat, update the rows as well.
 
 ## Honesty
 - Never invent or inflate an experience, a figure, a skill, a date, a diploma or a source. Every fact comes from Profile, My CV or the chat. A missing fact is a question for the user.

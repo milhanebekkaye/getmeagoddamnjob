@@ -10,7 +10,7 @@ Read `references/rules.md`. If the user wants to create, change or stop the auto
 The user may not be there: do not ask questions in the chat, create a "Question" row instead. Never widen what Settings allow because nobody is there to answer.
 
 Order matters:
-1. **Settings.** "Pause everything" ticked: stop, one line. Read which boxes are ticked. Page, Notion or mailbox unreachable: do what is possible without it, never guess what was sent, and report it.
+1. **Settings.** "Pause everything" ticked: stop, one line. Read which choices are ticked. Today is not a ticked day and the run is scheduled: stop, one line. The ticked days no longer match the scheduled task: update the task if you can, otherwise create a "Question". Page, Notion or mailbox unreachable: do what is possible without it, never guess what was sent, and report it.
 2. **Resume.** An unfinished run of today by you already exists in Runs: continue it instead of starting another. Otherwise create it.
 3. **Answers.** Handle each open row with an answer, using job-send.
 4. **What was sent.** Compare open drafts and actions with Sent. Update the page for what the user sent from their mailbox.

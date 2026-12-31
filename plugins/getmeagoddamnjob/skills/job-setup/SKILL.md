@@ -50,7 +50,7 @@ Cards 7 and 8. Whatever the choice, each email is first a draft.
 Show a short recap: who I am, what I look for, what I refuse, how it runs. Card 9, until they agree.
 
 ## 8. The page
-Build the page following `references/notion-template.md`, in the user's language, with three or four example rows clearly named "Example". Share the link, then card 10. Show how to answer a row. Adjust with the user until they are happy. Then remove your own example rows (only rows you created and named "Example"; if deleting is not possible, set them to Cancelled) and fill in Profile, My CV and Settings with the real data.
+Build the page following `references/notion-template.md`, in the user's language, with three or four example rows clearly named "Example". Share the link, then card 10. Show how to answer a row. Adjust with the user until they are happy. Then remove your own example rows (only rows you created and named "Example"; if deleting is not possible, set them to Cancelled) and fill in Profile, My CV and Settings with the real data. Settings come from the user's answers in this setup only: if the CV or memory says otherwise, the answers win.
 
 My CV must contain the complete text of the CV plus the extra experiences: automatic runs have no access to files from this chat and rely on it.
 
