@@ -13,7 +13,7 @@ Ce plugin aide à trouver un emploi, un stage ou une alternance. Claude apprend 
 
 **Le passage automatique** se crée à la fin du démarrage : tu choisis les jours et l'heure. Plus tard, dis « crée mes tâches planifiées » ou « change l'heure ».
 
-**Il te faut** un compte Claude, un compte Notion gratuit et un compte Gmail. Le passage automatique chaque jour demande un abonnement Claude payant. Sans abonnement, tu lances la recherche toi-même en une phrase.
+**Il te faut** un compte Claude payant, un compte Notion gratuit et un compte Gmail. L'abonnement Claude payant est nécessaire en pratique : avec un compte gratuit, la conversation se bloque après quelques messages, et il n'y a pas de passage automatique.
 
 **Où sont tes CV et lettres ?** Dans ta page Notion, à chaque candidature. Avec l'application Claude sur ordinateur, tu peux aussi avoir un dossier rangé, avec un sous-dossier par candidature.
 
@@ -34,7 +34,7 @@ This plugin helps you find a job, an internship or an apprenticeship. Claude lea
 
 **The automatic run** is created at the end of the setup: you choose the days and the time. Later, say "schedule my daily run" or "change the time".
 
-**You need** a Claude account, a free Notion account and a Gmail account. The automatic daily run needs a paid Claude plan. Without one, you start each search yourself with one sentence.
+**You need** a paid Claude account, a free Notion account and a Gmail account. A paid Claude plan is needed in practice: a free account stops after a few messages and has no automatic run.
 
 **Where are your CVs and letters?** In your Notion page, for every application. With the Claude desktop app, you can also get a tidy folder on your computer, with one sub-folder per application.
 

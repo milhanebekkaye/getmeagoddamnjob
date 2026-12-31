@@ -1,13 +1,20 @@
 ---
 name: job-setup
-description: Guided first start of the user's job, internship or apprenticeship search. Learns their background, connects Notion and Gmail, builds their Notion page and runs a first search. Use when the user says "help me find a job", "aide-moi à trouver un job", "je cherche un stage", "je cherche une alternance", "set up my job search", "on commence", "démarre le plugin", "start", "how do I start", has just installed Get Me a Goddamn Job, or wants to resume or redo the setup. Use it too when another job skill finds no page yet.
+description: Guided first start of the user's job, internship or apprenticeship search. Learns their background, connects Notion and Gmail, builds their Notion page and runs a first search. Use when the user says "help me find a job", "aide-moi à trouver un job", "je cherche un stage", "je cherche une alternance", "set up my job search", "on commence", "démarre le plugin", "start", "how do I start", has just installed Get Me a Goddamn Job, says "on continue ma recherche de job" or "let's continue my job search", or wants to redo the setup. Use it too when another job skill finds no page yet.
 ---
 
 # First start
 
-Read `references/rules.md` first. This is a warm, guided conversation, about 20 to 30 minutes. One question at a time; use tappable choices when available. Never show the whole plan as a wall of text: say in two sentences what will happen, then begin.
+Read `references/rules.md` first. This is a warm, guided conversation, about 20 to 30 minutes. Group up to three short, related questions per message, with tappable choices when available; keep open questions about their story one at a time. Never show the whole plan as a wall of text: say in two sentences what will happen, then begin.
 
 If the page already exists, do not restart: check what is missing in Profile and Settings and continue from there. After step 2, save progress in Notion as you go so the user can stop at any time.
+
+## Keep it light
+Every message and every page read uses up the user's Claude allowance.
+- At the start, say that a paid Claude plan is needed in practice: a free account usually stops after a few messages. Let them continue if they want.
+- Do not ask what the CV or the chat already says. Do not reread a page you just wrote. Do not repeat the whole recap after each correction.
+- After step 7, if the conversation is already long, save everything in Profile, My CV and Settings, then suggest a new conversation with the sentence "On continue ma recherche de job" / "Let's continue my job search". Nothing is lost.
+- If the user comes back after being cut off, read "For the AI" and Profile, say in one line where you stopped, and carry on.
 
 ## 1. Language and goal
 Ask the language (default: the one they write in), then what they look for: job, internship, apprenticeship. This changes the vocabulary and the dates to ask for.
